@@ -145,7 +145,6 @@ const aIMG = [
   ],
   [
     "Tropical Outlook",
-    "https://www.nhc.noaa.gov/xgtwo/two_atl_0d0.png",
     "https://www.nhc.noaa.gov/xgtwo/two_atl_2d0.png",
     "https://www.nhc.noaa.gov/xgtwo/two_atl_7d0.png",
     "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/SECTOR/taw/Sandwich/1800x1080.jpg",	
