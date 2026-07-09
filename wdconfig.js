@@ -105,6 +105,7 @@ const aIMG = [
     "https://graphical.weather.gov/GraphicalNDFD.php?width=515&timezone=EDT&sector=CONUS&element=t&n=4",
     "https://www.wpc.ncep.noaa.gov/heat_index_MAX/bchi_day3.gif",
     "https://www.cpc.ncep.noaa.gov/products/stratosphere/uv_index/uvi_map.gif",
+	"https://www.spc.noaa.gov/products/activity_loop.gif",
   ],
   [
      "Forecast & Activity",
