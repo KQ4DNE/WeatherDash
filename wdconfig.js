@@ -112,7 +112,6 @@ const aIMG = [
 	"https://www.wpc.ncep.noaa.gov/noaa/noaa.gif",
 	"https://www.spc.noaa.gov/exper/mesoanalysis/activity_loop.gif",
 	"https://www.spc.noaa.gov/products/watch/validww.png",
-	"https://www.spc.noaa.gov/products/exper/day4-8/day48prob.gif",
 	"https://www.wpc.ncep.noaa.gov/threats/final/hazards_d3_7_contours.png",
 	"https://www.wpc.ncep.noaa.gov/qpf/fill_94qwbg.gif",
 	"https://forecast.weather.gov/wwamap/png/lwx.png",
