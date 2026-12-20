@@ -126,7 +126,6 @@ const aIMG = [
   ],
  [
     "FFX Traffic",
-    "https://cctv.trafficview.org/thumbnail/VDOT_1435",
     "https://cctv.trafficview.org/thumbnail/VDOT_1450",
     "https://cctv.trafficview.org/thumbnail/VDOT_1713",
     "https://cctv.trafficview.org/thumbnail/VDOT_1710",
